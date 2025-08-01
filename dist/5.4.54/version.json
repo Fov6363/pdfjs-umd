@@ -1,0 +1,10 @@
+{
+  "version": "5.4.54",
+  "buildDate": "2025-08-01T06:30:33.410Z",
+  "files": [
+    "pdf.umd.js",
+    "pdf.umd.js.map",
+    "pdf.worker.umd.js",
+    "pdf.worker.umd.js.map"
+  ]
+}

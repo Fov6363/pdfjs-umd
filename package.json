@@ -1,0 +1,22 @@
+{
+  "name": "pdfjs-umd",
+  "version": "1.0.0",
+  "description": "Convert PDF.js mjs files to UMD format",
+  "main": "index.js",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "download": "node scripts/download.js",
+    "extract": "node scripts/extract.js",
+    "clean": "rimraf temp dist build"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.10"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^28.0.6",
+    "@rollup/plugin-node-resolve": "^16.0.1",
+    "rollup": "^2.79.2",
+    "rollup-plugin-terser": "^7.0.2",
+    "rimraf": "^5.0.5"
+  }
+}
